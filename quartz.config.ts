@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
+    pageTitle: "Quartz 4", //este es el título
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
